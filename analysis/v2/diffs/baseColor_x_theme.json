@@ -1,0 +1,13 @@
+{
+  "interaction": "uncertain",
+  "confidence": "uncertain",
+  "evidence": [
+    {
+      "type": "generated-output",
+      "ref": "analysis/v2/generated/baseColor_x_theme__combined"
+    }
+  ],
+  "note": "Failed to scaffold scenario \"baseColor_x_theme__combined\".\n\nSomething went wrong. Please check the error below for more details.\nIf the problem persists, please open an issue on GitHub.\n\nMessage:\nFailed to fetch from registry (400): https://ui.shadcn.com/init?base=radix&style=nova&baseColor=stone&theme=blue&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&preset=bJaJyS&template=next&track=1\n\nSuggestion:\nThere was a client error. Check your request parameters.",
+  "impactedArtifacts": [],
+  "impactedTokens": []
+}

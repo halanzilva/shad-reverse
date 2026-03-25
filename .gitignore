@@ -1,0 +1,6 @@
+.DS_Store
+node_modules
+analysis/tmp
+analysis/generated
+analysis/snapshots
+analysis/v2/generated

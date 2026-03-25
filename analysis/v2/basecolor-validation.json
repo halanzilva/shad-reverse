@@ -1,0 +1,386 @@
+{
+  "probedAt": "2026-03-24T05:45:36.293Z",
+  "baselineContext": {
+    "base": "radix",
+    "style": "nova",
+    "theme": "neutral",
+    "iconLibrary": "lucide",
+    "font": "inter",
+    "fontHeading": "inherit",
+    "radius": "default",
+    "menuAccent": "subtle",
+    "menuColor": "default",
+    "chartColor": "neutral",
+    "rtl": false,
+    "templates": [
+      "next",
+      "vite"
+    ]
+  },
+  "results": [
+    {
+      "template": "next",
+      "baseColor": "neutral",
+      "status": 200,
+      "ok": true,
+      "category": "observed-valid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=neutral&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "stone",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=stone&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "zinc",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=zinc&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "gray",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=gray&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "mauve",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=mauve&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "olive",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=olive&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "mist",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=mist&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "next",
+      "baseColor": "taupe",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=taupe&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=next&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "neutral",
+      "status": 200,
+      "ok": true,
+      "category": "observed-valid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=neutral&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "stone",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=stone&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "zinc",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=zinc&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "gray",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=gray&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "mauve",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=mauve&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "olive",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=olive&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "mist",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=mist&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    },
+    {
+      "template": "vite",
+      "baseColor": "taupe",
+      "status": 400,
+      "ok": false,
+      "category": "observed-invalid",
+      "url": "https://ui.shadcn.com/init?base=radix&style=nova&baseColor=taupe&theme=neutral&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&template=vite&track=1"
+    }
+  ],
+  "byBaseColor": {
+    "neutral": {
+      "status": "observed-valid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-valid",
+          "status": 200,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-valid",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#neutral[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#neutral[1]"
+        }
+      ]
+    },
+    "stone": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#stone[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#stone[1]"
+        }
+      ]
+    },
+    "zinc": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#zinc[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#zinc[1]"
+        }
+      ]
+    },
+    "gray": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#gray[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#gray[1]"
+        }
+      ]
+    },
+    "mauve": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#mauve[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#mauve[1]"
+        }
+      ]
+    },
+    "olive": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#olive[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#olive[1]"
+        }
+      ]
+    },
+    "mist": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#mist[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#mist[1]"
+        }
+      ]
+    },
+    "taupe": {
+      "status": "observed-invalid",
+      "templates": [
+        {
+          "template": "next",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        },
+        {
+          "template": "vite",
+          "category": "observed-invalid",
+          "status": 400,
+          "error": null
+        }
+      ],
+      "confidence": "observed",
+      "evidence": [
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#taupe[0]"
+        },
+        {
+          "type": "endpoint-probe",
+          "ref": "analysis/v2/basecolor-validation.json#taupe[1]"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "endpoint-probe",
+        "ref": "analysis/v2/basecolor-validation.json"
+      }
+    ],
+    "conclusion": "baseColor validity must be treated as endpoint-context specific. Values should not be considered generator-safe solely because they are exported by the package."
+  }
+}

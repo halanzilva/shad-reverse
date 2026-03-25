@@ -1,0 +1,23 @@
+{
+  "id": "menuColor_inverted-vs-baseline",
+  "changedFiles": [
+    "components.json"
+  ],
+  "componentsJsonDiff": {
+    "menuColor": {
+      "before": "default",
+      "after": "inverted"
+    }
+  },
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {},
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": []
+}

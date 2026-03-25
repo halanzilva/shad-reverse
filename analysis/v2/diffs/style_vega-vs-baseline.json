@@ -1,0 +1,23 @@
+{
+  "id": "style_vega-vs-baseline",
+  "changedFiles": [
+    "components.json"
+  ],
+  "componentsJsonDiff": {
+    "style": {
+      "before": "radix-nova",
+      "after": "radix-vega"
+    }
+  },
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {},
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": []
+}

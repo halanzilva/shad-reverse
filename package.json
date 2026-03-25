@@ -1,0 +1,14 @@
+{
+  "name": "shadcn-reverse",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Reverse-engineering workspace for shadcn create theme and preset behavior.",
+  "scripts": {
+    "analyze": "node scripts/analyze-shadcn-create.mjs",
+    "validate:round2": "node scripts/validate-shadcn-round2.mjs"
+  },
+  "dependencies": {
+    "shadcn": "^4.1.0"
+  }
+}

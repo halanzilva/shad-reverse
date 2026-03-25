@@ -1,0 +1,25 @@
+{
+  "id": "radius_large-vs-baseline",
+  "changedFiles": [
+    "app/globals.css"
+  ],
+  "componentsJsonDiff": {},
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {
+      "--radius": {
+        "before": "0.625rem",
+        "after": "0.875rem"
+      }
+    },
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": [
+    "--radius"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "pair": "theme_x_menuColor",
+  "left": "theme_blue",
+  "right": "menuColor_inverted",
+  "interaction": "additive",
+  "impactedArtifacts": [
+    "app/globals.css",
+    "components.json"
+  ],
+  "impactedTokens": [
+    "--primary",
+    "--primary-foreground",
+    "--secondary",
+    "--secondary-foreground",
+    "--sidebar-primary",
+    "--sidebar-primary-foreground"
+  ],
+  "combinedDiff": {
+    "id": "theme_x_menuColor__combined-vs-baseline",
+    "changedFiles": [
+      "app/globals.css",
+      "components.json"
+    ],
+    "componentsJsonDiff": {
+      "menuColor": {
+        "before": "default",
+        "after": "inverted"
+      }
+    },
+    "packageDiff": {
+      "dependencies": {},
+      "devDependencies": {}
+    },
+    "layoutFontDiff": {},
+    "cssVarChanges": {
+      ":root": {
+        "--primary": {
+          "before": "oklch(0.205 0 0)",
+          "after": "oklch(0.488 0.243 264.376)"
+        },
+        "--primary-foreground": {
+          "before": "oklch(0.985 0 0)",
+          "after": "oklch(0.97 0.014 254.604)"
+        },
+        "--secondary": {
+          "before": "oklch(0.97 0 0)",
+          "after": "oklch(0.967 0.001 286.375)"
+        },
+        "--secondary-foreground": {
+          "before": "oklch(0.205 0 0)",
+          "after": "oklch(0.21 0.006 285.885)"
+        },
+        "--sidebar-primary": {
+          "before": "oklch(0.205 0 0)",
+          "after": "oklch(0.546 0.245 262.881)"
+        },
+        "--sidebar-primary-foreground": {
+          "before": "oklch(0.985 0 0)",
+          "after": "oklch(0.97 0.014 254.604)"
+        }
+      },
+      ".dark": {},
+      "@theme inline": {}
+    },
+    "changedCssVars": [
+      "--primary",
+      "--primary-foreground",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground"
+    ]
+  },
+  "confidence": "observed",
+  "evidence": [
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/theme_x_menuColor__combined-vs-baseline.json"
+    },
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/theme_blue-vs-baseline.json"
+    },
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/menuColor_inverted-vs-baseline.json"
+    }
+  ],
+  "note": "Union files: app/globals.css, components.json. Combined files: app/globals.css, components.json. Union vars: --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Combined vars: --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Interaction classified as additive."
+}

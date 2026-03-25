@@ -1,0 +1,1469 @@
+{
+  "theme_x_menuAccent": {
+    "pair": "theme_x_menuAccent",
+    "left": "theme_blue",
+    "right": "menuAccent_bold",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css",
+      "components.json"
+    ],
+    "impactedTokens": [
+      "--accent",
+      "--accent-foreground",
+      "--primary",
+      "--primary-foreground",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground"
+    ],
+    "combinedDiff": {
+      "id": "theme_x_menuAccent__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css",
+        "components.json"
+      ],
+      "componentsJsonDiff": {
+        "menuAccent": {
+          "before": "subtle",
+          "after": "bold"
+        }
+      },
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {},
+      "cssVarChanges": {
+        ":root": {
+          "--accent": {
+            "before": "oklch(0.97 0 0)",
+            "after": "oklch(0.488 0.243 264.376)"
+          },
+          "--accent-foreground": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          },
+          "--primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.488 0.243 264.376)"
+          },
+          "--primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          },
+          "--secondary": {
+            "before": "oklch(0.97 0 0)",
+            "after": "oklch(0.967 0.001 286.375)"
+          },
+          "--secondary-foreground": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.21 0.006 285.885)"
+          },
+          "--sidebar-primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.546 0.245 262.881)"
+          },
+          "--sidebar-primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          }
+        },
+        ".dark": {},
+        "@theme inline": {}
+      },
+      "changedCssVars": [
+        "--accent",
+        "--accent-foreground",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/theme_x_menuAccent__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/theme_blue-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/menuAccent_bold-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css, components.json. Combined files: app/globals.css, components.json. Union vars: --accent, --accent-foreground, --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Combined vars: --accent, --accent-foreground, --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Interaction classified as additive."
+  },
+  "theme_x_menuColor": {
+    "pair": "theme_x_menuColor",
+    "left": "theme_blue",
+    "right": "menuColor_inverted",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css",
+      "components.json"
+    ],
+    "impactedTokens": [
+      "--primary",
+      "--primary-foreground",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground"
+    ],
+    "combinedDiff": {
+      "id": "theme_x_menuColor__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css",
+        "components.json"
+      ],
+      "componentsJsonDiff": {
+        "menuColor": {
+          "before": "default",
+          "after": "inverted"
+        }
+      },
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {},
+      "cssVarChanges": {
+        ":root": {
+          "--primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.488 0.243 264.376)"
+          },
+          "--primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          },
+          "--secondary": {
+            "before": "oklch(0.97 0 0)",
+            "after": "oklch(0.967 0.001 286.375)"
+          },
+          "--secondary-foreground": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.21 0.006 285.885)"
+          },
+          "--sidebar-primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.546 0.245 262.881)"
+          },
+          "--sidebar-primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          }
+        },
+        ".dark": {},
+        "@theme inline": {}
+      },
+      "changedCssVars": [
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/theme_x_menuColor__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/theme_blue-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/menuColor_inverted-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css, components.json. Combined files: app/globals.css, components.json. Union vars: --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Combined vars: --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Interaction classified as additive."
+  },
+  "style_x_fontHeading": {
+    "pair": "style_x_fontHeading",
+    "left": "style_vega",
+    "right": "fontHeading_playfair",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css",
+      "app/layout.tsx",
+      "components.json"
+    ],
+    "impactedTokens": [
+      "--accent",
+      "--accent-foreground",
+      "--background",
+      "--border",
+      "--card",
+      "--card-foreground",
+      "--chart-1",
+      "--chart-2",
+      "--chart-3",
+      "--chart-4",
+      "--chart-5",
+      "--color-accent",
+      "--color-accent-foreground",
+      "--color-background",
+      "--color-border",
+      "--color-card",
+      "--color-card-foreground",
+      "--color-chart-1",
+      "--color-chart-2",
+      "--color-chart-3",
+      "--color-chart-4",
+      "--color-chart-5",
+      "--color-destructive",
+      "--color-foreground",
+      "--color-input",
+      "--color-muted",
+      "--color-muted-foreground",
+      "--color-popover",
+      "--color-popover-foreground",
+      "--color-primary",
+      "--color-primary-foreground",
+      "--color-ring",
+      "--color-secondary",
+      "--color-secondary-foreground",
+      "--color-sidebar",
+      "--color-sidebar-accent",
+      "--color-sidebar-accent-foreground",
+      "--color-sidebar-border",
+      "--color-sidebar-foreground",
+      "--color-sidebar-primary",
+      "--color-sidebar-primary-foreground",
+      "--color-sidebar-ring",
+      "--destructive",
+      "--font-heading",
+      "--font-sans",
+      "--foreground",
+      "--input",
+      "--muted",
+      "--muted-foreground",
+      "--popover",
+      "--popover-foreground",
+      "--primary",
+      "--primary-foreground",
+      "--radius",
+      "--radius-2xl",
+      "--radius-3xl",
+      "--radius-4xl",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-sm",
+      "--radius-xl",
+      "--ring",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar",
+      "--sidebar-accent",
+      "--sidebar-accent-foreground",
+      "--sidebar-border",
+      "--sidebar-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground",
+      "--sidebar-ring"
+    ],
+    "combinedDiff": {
+      "id": "style_x_fontHeading__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css",
+        "app/layout.tsx",
+        "components.json"
+      ],
+      "componentsJsonDiff": {
+        "style": {
+          "before": "radix-nova",
+          "after": "radix-vega"
+        }
+      },
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {
+        "importedFonts": {
+          "before": [
+            "Geist",
+            "Geist_Mono",
+            "Inter"
+          ],
+          "after": [
+            "Geist",
+            "Geist_Mono",
+            "Inter",
+            "Playfair_Display"
+          ]
+        },
+        "variables": {
+          "before": [
+            "--font-sans",
+            "--font-mono"
+          ],
+          "after": [
+            "--font-heading",
+            "--font-sans",
+            "--font-mono"
+          ]
+        }
+      },
+      "cssVarChanges": {
+        ":root": {},
+        ".dark": {
+          "--accent": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--accent-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--background": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--border": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--card": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--card-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--chart-1": {
+            "before": null,
+            "after": "oklch(0.87 0 0)"
+          },
+          "--chart-2": {
+            "before": null,
+            "after": "oklch(0.556 0 0)"
+          },
+          "--chart-3": {
+            "before": null,
+            "after": "oklch(0.439 0 0)"
+          },
+          "--chart-4": {
+            "before": null,
+            "after": "oklch(0.371 0 0)"
+          },
+          "--chart-5": {
+            "before": null,
+            "after": "oklch(0.269 0 0)"
+          },
+          "--color-accent": {
+            "before": "var(--accent)",
+            "after": null
+          },
+          "--color-accent-foreground": {
+            "before": "var(--accent-foreground)",
+            "after": null
+          },
+          "--color-background": {
+            "before": "var(--background)",
+            "after": null
+          },
+          "--color-border": {
+            "before": "var(--border)",
+            "after": null
+          },
+          "--color-card": {
+            "before": "var(--card)",
+            "after": null
+          },
+          "--color-card-foreground": {
+            "before": "var(--card-foreground)",
+            "after": null
+          },
+          "--color-chart-1": {
+            "before": "var(--chart-1)",
+            "after": null
+          },
+          "--color-chart-2": {
+            "before": "var(--chart-2)",
+            "after": null
+          },
+          "--color-chart-3": {
+            "before": "var(--chart-3)",
+            "after": null
+          },
+          "--color-chart-4": {
+            "before": "var(--chart-4)",
+            "after": null
+          },
+          "--color-chart-5": {
+            "before": "var(--chart-5)",
+            "after": null
+          },
+          "--color-destructive": {
+            "before": "var(--destructive)",
+            "after": null
+          },
+          "--color-foreground": {
+            "before": "var(--foreground)",
+            "after": null
+          },
+          "--color-input": {
+            "before": "var(--input)",
+            "after": null
+          },
+          "--color-muted": {
+            "before": "var(--muted)",
+            "after": null
+          },
+          "--color-muted-foreground": {
+            "before": "var(--muted-foreground)",
+            "after": null
+          },
+          "--color-popover": {
+            "before": "var(--popover)",
+            "after": null
+          },
+          "--color-popover-foreground": {
+            "before": "var(--popover-foreground)",
+            "after": null
+          },
+          "--color-primary": {
+            "before": "var(--primary)",
+            "after": null
+          },
+          "--color-primary-foreground": {
+            "before": "var(--primary-foreground)",
+            "after": null
+          },
+          "--color-ring": {
+            "before": "var(--ring)",
+            "after": null
+          },
+          "--color-secondary": {
+            "before": "var(--secondary)",
+            "after": null
+          },
+          "--color-secondary-foreground": {
+            "before": "var(--secondary-foreground)",
+            "after": null
+          },
+          "--color-sidebar": {
+            "before": "var(--sidebar)",
+            "after": null
+          },
+          "--color-sidebar-accent": {
+            "before": "var(--sidebar-accent)",
+            "after": null
+          },
+          "--color-sidebar-accent-foreground": {
+            "before": "var(--sidebar-accent-foreground)",
+            "after": null
+          },
+          "--color-sidebar-border": {
+            "before": "var(--sidebar-border)",
+            "after": null
+          },
+          "--color-sidebar-foreground": {
+            "before": "var(--sidebar-foreground)",
+            "after": null
+          },
+          "--color-sidebar-primary": {
+            "before": "var(--sidebar-primary)",
+            "after": null
+          },
+          "--color-sidebar-primary-foreground": {
+            "before": "var(--sidebar-primary-foreground)",
+            "after": null
+          },
+          "--color-sidebar-ring": {
+            "before": "var(--sidebar-ring)",
+            "after": null
+          },
+          "--destructive": {
+            "before": null,
+            "after": "oklch(0.577 0.245 27.325)"
+          },
+          "--font-heading": {
+            "before": "var(--font-sans)",
+            "after": null
+          },
+          "--font-sans": {
+            "before": "var(--font-sans)",
+            "after": null
+          },
+          "--foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--input": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--muted": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--muted-foreground": {
+            "before": null,
+            "after": "oklch(0.556 0 0)"
+          },
+          "--popover": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--popover-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--primary": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--primary-foreground": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--radius": {
+            "before": null,
+            "after": "0.625rem"
+          },
+          "--radius-2xl": {
+            "before": "calc(var(--radius) * 1.8)",
+            "after": null
+          },
+          "--radius-3xl": {
+            "before": "calc(var(--radius) * 2.2)",
+            "after": null
+          },
+          "--radius-4xl": {
+            "before": "calc(var(--radius) * 2.6)",
+            "after": null
+          },
+          "--radius-lg": {
+            "before": "var(--radius)",
+            "after": null
+          },
+          "--radius-md": {
+            "before": "calc(var(--radius) * 0.8)",
+            "after": null
+          },
+          "--radius-sm": {
+            "before": "calc(var(--radius) * 0.6)",
+            "after": null
+          },
+          "--radius-xl": {
+            "before": "calc(var(--radius) * 1.4)",
+            "after": null
+          },
+          "--ring": {
+            "before": null,
+            "after": "oklch(0.708 0 0)"
+          },
+          "--secondary": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--secondary-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--sidebar-accent": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--sidebar-accent-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar-border": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--sidebar-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--sidebar-primary": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar-primary-foreground": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--sidebar-ring": {
+            "before": null,
+            "after": "oklch(0.708 0 0)"
+          }
+        },
+        "@theme inline": {
+          "--font-heading": {
+            "before": "var(--font-sans)",
+            "after": "var(--font-heading)"
+          }
+        }
+      },
+      "changedCssVars": [
+        "--accent",
+        "--accent-foreground",
+        "--background",
+        "--border",
+        "--card",
+        "--card-foreground",
+        "--chart-1",
+        "--chart-2",
+        "--chart-3",
+        "--chart-4",
+        "--chart-5",
+        "--color-accent",
+        "--color-accent-foreground",
+        "--color-background",
+        "--color-border",
+        "--color-card",
+        "--color-card-foreground",
+        "--color-chart-1",
+        "--color-chart-2",
+        "--color-chart-3",
+        "--color-chart-4",
+        "--color-chart-5",
+        "--color-destructive",
+        "--color-foreground",
+        "--color-input",
+        "--color-muted",
+        "--color-muted-foreground",
+        "--color-popover",
+        "--color-popover-foreground",
+        "--color-primary",
+        "--color-primary-foreground",
+        "--color-ring",
+        "--color-secondary",
+        "--color-secondary-foreground",
+        "--color-sidebar",
+        "--color-sidebar-accent",
+        "--color-sidebar-accent-foreground",
+        "--color-sidebar-border",
+        "--color-sidebar-foreground",
+        "--color-sidebar-primary",
+        "--color-sidebar-primary-foreground",
+        "--color-sidebar-ring",
+        "--destructive",
+        "--font-heading",
+        "--font-sans",
+        "--foreground",
+        "--input",
+        "--muted",
+        "--muted-foreground",
+        "--popover",
+        "--popover-foreground",
+        "--primary",
+        "--primary-foreground",
+        "--radius",
+        "--radius-2xl",
+        "--radius-3xl",
+        "--radius-4xl",
+        "--radius-lg",
+        "--radius-md",
+        "--radius-sm",
+        "--radius-xl",
+        "--ring",
+        "--secondary",
+        "--secondary-foreground",
+        "--sidebar",
+        "--sidebar-accent",
+        "--sidebar-accent-foreground",
+        "--sidebar-border",
+        "--sidebar-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground",
+        "--sidebar-ring"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/style_x_fontHeading__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/style_vega-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/fontHeading_playfair-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css, app/layout.tsx, components.json. Combined files: app/globals.css, app/layout.tsx, components.json. Union vars: --accent, --accent-foreground, --background, --border, --card, --card-foreground, --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-card, --color-card-foreground, --color-chart-1, --color-chart-2, --color-chart-3, --color-chart-4, --color-chart-5, --color-destructive, --color-foreground, --color-input, --color-muted, --color-muted-foreground, --color-popover, --color-popover-foreground, --color-primary, --color-primary-foreground, --color-ring, --color-secondary, --color-secondary-foreground, --color-sidebar, --color-sidebar-accent, --color-sidebar-accent-foreground, --color-sidebar-border, --color-sidebar-foreground, --color-sidebar-primary, --color-sidebar-primary-foreground, --color-sidebar-ring, --destructive, --font-heading, --font-sans, --foreground, --input, --muted, --muted-foreground, --popover, --popover-foreground, --primary, --primary-foreground, --radius, --radius-2xl, --radius-3xl, --radius-4xl, --radius-lg, --radius-md, --radius-sm, --radius-xl, --ring, --secondary, --secondary-foreground, --sidebar, --sidebar-accent, --sidebar-accent-foreground, --sidebar-border, --sidebar-foreground, --sidebar-primary, --sidebar-primary-foreground, --sidebar-ring. Combined vars: --accent, --accent-foreground, --background, --border, --card, --card-foreground, --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-card, --color-card-foreground, --color-chart-1, --color-chart-2, --color-chart-3, --color-chart-4, --color-chart-5, --color-destructive, --color-foreground, --color-input, --color-muted, --color-muted-foreground, --color-popover, --color-popover-foreground, --color-primary, --color-primary-foreground, --color-ring, --color-secondary, --color-secondary-foreground, --color-sidebar, --color-sidebar-accent, --color-sidebar-accent-foreground, --color-sidebar-border, --color-sidebar-foreground, --color-sidebar-primary, --color-sidebar-primary-foreground, --color-sidebar-ring, --destructive, --font-heading, --font-sans, --foreground, --input, --muted, --muted-foreground, --popover, --popover-foreground, --primary, --primary-foreground, --radius, --radius-2xl, --radius-3xl, --radius-4xl, --radius-lg, --radius-md, --radius-sm, --radius-xl, --ring, --secondary, --secondary-foreground, --sidebar, --sidebar-accent, --sidebar-accent-foreground, --sidebar-border, --sidebar-foreground, --sidebar-primary, --sidebar-primary-foreground, --sidebar-ring. Interaction classified as additive."
+  },
+  "base_x_style": {
+    "pair": "base_x_style",
+    "left": "base_base",
+    "right": "style_vega",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "components.json",
+      "package.json"
+    ],
+    "impactedTokens": [],
+    "combinedDiff": {
+      "id": "base_x_style__combined-vs-baseline",
+      "changedFiles": [
+        "components.json",
+        "package.json"
+      ],
+      "componentsJsonDiff": {
+        "style": {
+          "before": "radix-nova",
+          "after": "base-vega"
+        }
+      },
+      "packageDiff": {
+        "dependencies": {
+          "@base-ui/react": {
+            "before": null,
+            "after": "^1.3.0"
+          },
+          "radix-ui": {
+            "before": "^1.4.3",
+            "after": null
+          }
+        },
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {},
+      "cssVarChanges": {
+        ":root": {},
+        ".dark": {},
+        "@theme inline": {}
+      },
+      "changedCssVars": []
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/base_x_style__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/base_base-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/style_vega-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: components.json, package.json. Combined files: components.json, package.json. Union vars: none. Combined vars: none. Interaction classified as additive."
+  },
+  "baseColor_x_theme": {
+    "interaction": "uncertain",
+    "confidence": "uncertain",
+    "evidence": [
+      {
+        "type": "generated-output",
+        "ref": "analysis/v2/generated/baseColor_x_theme__combined"
+      }
+    ],
+    "note": "Failed to scaffold scenario \"baseColor_x_theme__combined\".\n\nSomething went wrong. Please check the error below for more details.\nIf the problem persists, please open an issue on GitHub.\n\nMessage:\nFailed to fetch from registry (400): https://ui.shadcn.com/init?base=radix&style=nova&baseColor=stone&theme=blue&iconLibrary=lucide&font=inter&rtl=false&menuAccent=subtle&menuColor=default&radius=default&chartColor=neutral&preset=bJaJyS&template=next&track=1\n\nSuggestion:\nThere was a client error. Check your request parameters.",
+    "impactedArtifacts": [],
+    "impactedTokens": []
+  },
+  "chartColor_x_theme": {
+    "pair": "chartColor_x_theme",
+    "left": "chartColor_blue",
+    "right": "theme_blue",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css"
+    ],
+    "impactedTokens": [
+      "--chart-1",
+      "--chart-2",
+      "--chart-3",
+      "--chart-4",
+      "--chart-5",
+      "--primary",
+      "--primary-foreground",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground"
+    ],
+    "combinedDiff": {
+      "id": "chartColor_x_theme__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css"
+      ],
+      "componentsJsonDiff": {},
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {},
+      "cssVarChanges": {
+        ":root": {
+          "--chart-1": {
+            "before": "oklch(0.87 0 0)",
+            "after": "oklch(0.809 0.105 251.813)"
+          },
+          "--chart-2": {
+            "before": "oklch(0.556 0 0)",
+            "after": "oklch(0.623 0.214 259.815)"
+          },
+          "--chart-3": {
+            "before": "oklch(0.439 0 0)",
+            "after": "oklch(0.546 0.245 262.881)"
+          },
+          "--chart-4": {
+            "before": "oklch(0.371 0 0)",
+            "after": "oklch(0.488 0.243 264.376)"
+          },
+          "--chart-5": {
+            "before": "oklch(0.269 0 0)",
+            "after": "oklch(0.424 0.199 265.638)"
+          },
+          "--primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.488 0.243 264.376)"
+          },
+          "--primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          },
+          "--secondary": {
+            "before": "oklch(0.97 0 0)",
+            "after": "oklch(0.967 0.001 286.375)"
+          },
+          "--secondary-foreground": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.21 0.006 285.885)"
+          },
+          "--sidebar-primary": {
+            "before": "oklch(0.205 0 0)",
+            "after": "oklch(0.546 0.245 262.881)"
+          },
+          "--sidebar-primary-foreground": {
+            "before": "oklch(0.985 0 0)",
+            "after": "oklch(0.97 0.014 254.604)"
+          }
+        },
+        ".dark": {},
+        "@theme inline": {}
+      },
+      "changedCssVars": [
+        "--chart-1",
+        "--chart-2",
+        "--chart-3",
+        "--chart-4",
+        "--chart-5",
+        "--primary",
+        "--primary-foreground",
+        "--secondary",
+        "--secondary-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/chartColor_x_theme__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/chartColor_blue-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/theme_blue-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css. Combined files: app/globals.css. Union vars: --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Combined vars: --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --primary, --primary-foreground, --secondary, --secondary-foreground, --sidebar-primary, --sidebar-primary-foreground. Interaction classified as additive."
+  },
+  "radius_x_style": {
+    "pair": "radius_x_style",
+    "left": "radius_large",
+    "right": "style_vega",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css",
+      "components.json"
+    ],
+    "impactedTokens": [
+      "--radius"
+    ],
+    "combinedDiff": {
+      "id": "radius_x_style__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css",
+        "components.json"
+      ],
+      "componentsJsonDiff": {
+        "style": {
+          "before": "radix-nova",
+          "after": "radix-vega"
+        }
+      },
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {},
+      "cssVarChanges": {
+        ":root": {
+          "--radius": {
+            "before": "0.625rem",
+            "after": "0.875rem"
+          }
+        },
+        ".dark": {},
+        "@theme inline": {}
+      },
+      "changedCssVars": [
+        "--radius"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/radius_x_style__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/radius_large-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/style_vega-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css, components.json. Combined files: app/globals.css, components.json. Union vars: --radius. Combined vars: --radius. Interaction classified as additive."
+  },
+  "font_x_fontHeading": {
+    "pair": "font_x_fontHeading",
+    "left": "font_figtree",
+    "right": "fontHeading_playfair",
+    "interaction": "additive",
+    "impactedArtifacts": [
+      "app/globals.css",
+      "app/layout.tsx"
+    ],
+    "impactedTokens": [
+      "--accent",
+      "--accent-foreground",
+      "--background",
+      "--border",
+      "--card",
+      "--card-foreground",
+      "--chart-1",
+      "--chart-2",
+      "--chart-3",
+      "--chart-4",
+      "--chart-5",
+      "--color-accent",
+      "--color-accent-foreground",
+      "--color-background",
+      "--color-border",
+      "--color-card",
+      "--color-card-foreground",
+      "--color-chart-1",
+      "--color-chart-2",
+      "--color-chart-3",
+      "--color-chart-4",
+      "--color-chart-5",
+      "--color-destructive",
+      "--color-foreground",
+      "--color-input",
+      "--color-muted",
+      "--color-muted-foreground",
+      "--color-popover",
+      "--color-popover-foreground",
+      "--color-primary",
+      "--color-primary-foreground",
+      "--color-ring",
+      "--color-secondary",
+      "--color-secondary-foreground",
+      "--color-sidebar",
+      "--color-sidebar-accent",
+      "--color-sidebar-accent-foreground",
+      "--color-sidebar-border",
+      "--color-sidebar-foreground",
+      "--color-sidebar-primary",
+      "--color-sidebar-primary-foreground",
+      "--color-sidebar-ring",
+      "--destructive",
+      "--font-heading",
+      "--font-sans",
+      "--foreground",
+      "--input",
+      "--muted",
+      "--muted-foreground",
+      "--popover",
+      "--popover-foreground",
+      "--primary",
+      "--primary-foreground",
+      "--radius",
+      "--radius-2xl",
+      "--radius-3xl",
+      "--radius-4xl",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-sm",
+      "--radius-xl",
+      "--ring",
+      "--secondary",
+      "--secondary-foreground",
+      "--sidebar",
+      "--sidebar-accent",
+      "--sidebar-accent-foreground",
+      "--sidebar-border",
+      "--sidebar-foreground",
+      "--sidebar-primary",
+      "--sidebar-primary-foreground",
+      "--sidebar-ring"
+    ],
+    "combinedDiff": {
+      "id": "font_x_fontHeading__combined-vs-baseline",
+      "changedFiles": [
+        "app/globals.css",
+        "app/layout.tsx"
+      ],
+      "componentsJsonDiff": {},
+      "packageDiff": {
+        "dependencies": {},
+        "devDependencies": {}
+      },
+      "layoutFontDiff": {
+        "importedFonts": {
+          "before": [
+            "Geist",
+            "Geist_Mono",
+            "Inter"
+          ],
+          "after": [
+            "Geist",
+            "Geist_Mono",
+            "Figtree",
+            "Playfair_Display"
+          ]
+        },
+        "variables": {
+          "before": [
+            "--font-sans",
+            "--font-mono"
+          ],
+          "after": [
+            "--font-heading",
+            "--font-sans",
+            "--font-mono"
+          ]
+        }
+      },
+      "cssVarChanges": {
+        ":root": {},
+        ".dark": {
+          "--accent": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--accent-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--background": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--border": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--card": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--card-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--chart-1": {
+            "before": null,
+            "after": "oklch(0.87 0 0)"
+          },
+          "--chart-2": {
+            "before": null,
+            "after": "oklch(0.556 0 0)"
+          },
+          "--chart-3": {
+            "before": null,
+            "after": "oklch(0.439 0 0)"
+          },
+          "--chart-4": {
+            "before": null,
+            "after": "oklch(0.371 0 0)"
+          },
+          "--chart-5": {
+            "before": null,
+            "after": "oklch(0.269 0 0)"
+          },
+          "--color-accent": {
+            "before": "var(--accent)",
+            "after": null
+          },
+          "--color-accent-foreground": {
+            "before": "var(--accent-foreground)",
+            "after": null
+          },
+          "--color-background": {
+            "before": "var(--background)",
+            "after": null
+          },
+          "--color-border": {
+            "before": "var(--border)",
+            "after": null
+          },
+          "--color-card": {
+            "before": "var(--card)",
+            "after": null
+          },
+          "--color-card-foreground": {
+            "before": "var(--card-foreground)",
+            "after": null
+          },
+          "--color-chart-1": {
+            "before": "var(--chart-1)",
+            "after": null
+          },
+          "--color-chart-2": {
+            "before": "var(--chart-2)",
+            "after": null
+          },
+          "--color-chart-3": {
+            "before": "var(--chart-3)",
+            "after": null
+          },
+          "--color-chart-4": {
+            "before": "var(--chart-4)",
+            "after": null
+          },
+          "--color-chart-5": {
+            "before": "var(--chart-5)",
+            "after": null
+          },
+          "--color-destructive": {
+            "before": "var(--destructive)",
+            "after": null
+          },
+          "--color-foreground": {
+            "before": "var(--foreground)",
+            "after": null
+          },
+          "--color-input": {
+            "before": "var(--input)",
+            "after": null
+          },
+          "--color-muted": {
+            "before": "var(--muted)",
+            "after": null
+          },
+          "--color-muted-foreground": {
+            "before": "var(--muted-foreground)",
+            "after": null
+          },
+          "--color-popover": {
+            "before": "var(--popover)",
+            "after": null
+          },
+          "--color-popover-foreground": {
+            "before": "var(--popover-foreground)",
+            "after": null
+          },
+          "--color-primary": {
+            "before": "var(--primary)",
+            "after": null
+          },
+          "--color-primary-foreground": {
+            "before": "var(--primary-foreground)",
+            "after": null
+          },
+          "--color-ring": {
+            "before": "var(--ring)",
+            "after": null
+          },
+          "--color-secondary": {
+            "before": "var(--secondary)",
+            "after": null
+          },
+          "--color-secondary-foreground": {
+            "before": "var(--secondary-foreground)",
+            "after": null
+          },
+          "--color-sidebar": {
+            "before": "var(--sidebar)",
+            "after": null
+          },
+          "--color-sidebar-accent": {
+            "before": "var(--sidebar-accent)",
+            "after": null
+          },
+          "--color-sidebar-accent-foreground": {
+            "before": "var(--sidebar-accent-foreground)",
+            "after": null
+          },
+          "--color-sidebar-border": {
+            "before": "var(--sidebar-border)",
+            "after": null
+          },
+          "--color-sidebar-foreground": {
+            "before": "var(--sidebar-foreground)",
+            "after": null
+          },
+          "--color-sidebar-primary": {
+            "before": "var(--sidebar-primary)",
+            "after": null
+          },
+          "--color-sidebar-primary-foreground": {
+            "before": "var(--sidebar-primary-foreground)",
+            "after": null
+          },
+          "--color-sidebar-ring": {
+            "before": "var(--sidebar-ring)",
+            "after": null
+          },
+          "--destructive": {
+            "before": null,
+            "after": "oklch(0.577 0.245 27.325)"
+          },
+          "--font-heading": {
+            "before": "var(--font-sans)",
+            "after": null
+          },
+          "--font-sans": {
+            "before": "var(--font-sans)",
+            "after": null
+          },
+          "--foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--input": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--muted": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--muted-foreground": {
+            "before": null,
+            "after": "oklch(0.556 0 0)"
+          },
+          "--popover": {
+            "before": null,
+            "after": "oklch(1 0 0)"
+          },
+          "--popover-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--primary": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--primary-foreground": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--radius": {
+            "before": null,
+            "after": "0.625rem"
+          },
+          "--radius-2xl": {
+            "before": "calc(var(--radius) * 1.8)",
+            "after": null
+          },
+          "--radius-3xl": {
+            "before": "calc(var(--radius) * 2.2)",
+            "after": null
+          },
+          "--radius-4xl": {
+            "before": "calc(var(--radius) * 2.6)",
+            "after": null
+          },
+          "--radius-lg": {
+            "before": "var(--radius)",
+            "after": null
+          },
+          "--radius-md": {
+            "before": "calc(var(--radius) * 0.8)",
+            "after": null
+          },
+          "--radius-sm": {
+            "before": "calc(var(--radius) * 0.6)",
+            "after": null
+          },
+          "--radius-xl": {
+            "before": "calc(var(--radius) * 1.4)",
+            "after": null
+          },
+          "--ring": {
+            "before": null,
+            "after": "oklch(0.708 0 0)"
+          },
+          "--secondary": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--secondary-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--sidebar-accent": {
+            "before": null,
+            "after": "oklch(0.97 0 0)"
+          },
+          "--sidebar-accent-foreground": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar-border": {
+            "before": null,
+            "after": "oklch(0.922 0 0)"
+          },
+          "--sidebar-foreground": {
+            "before": null,
+            "after": "oklch(0.145 0 0)"
+          },
+          "--sidebar-primary": {
+            "before": null,
+            "after": "oklch(0.205 0 0)"
+          },
+          "--sidebar-primary-foreground": {
+            "before": null,
+            "after": "oklch(0.985 0 0)"
+          },
+          "--sidebar-ring": {
+            "before": null,
+            "after": "oklch(0.708 0 0)"
+          }
+        },
+        "@theme inline": {
+          "--font-heading": {
+            "before": "var(--font-sans)",
+            "after": "var(--font-heading)"
+          }
+        }
+      },
+      "changedCssVars": [
+        "--accent",
+        "--accent-foreground",
+        "--background",
+        "--border",
+        "--card",
+        "--card-foreground",
+        "--chart-1",
+        "--chart-2",
+        "--chart-3",
+        "--chart-4",
+        "--chart-5",
+        "--color-accent",
+        "--color-accent-foreground",
+        "--color-background",
+        "--color-border",
+        "--color-card",
+        "--color-card-foreground",
+        "--color-chart-1",
+        "--color-chart-2",
+        "--color-chart-3",
+        "--color-chart-4",
+        "--color-chart-5",
+        "--color-destructive",
+        "--color-foreground",
+        "--color-input",
+        "--color-muted",
+        "--color-muted-foreground",
+        "--color-popover",
+        "--color-popover-foreground",
+        "--color-primary",
+        "--color-primary-foreground",
+        "--color-ring",
+        "--color-secondary",
+        "--color-secondary-foreground",
+        "--color-sidebar",
+        "--color-sidebar-accent",
+        "--color-sidebar-accent-foreground",
+        "--color-sidebar-border",
+        "--color-sidebar-foreground",
+        "--color-sidebar-primary",
+        "--color-sidebar-primary-foreground",
+        "--color-sidebar-ring",
+        "--destructive",
+        "--font-heading",
+        "--font-sans",
+        "--foreground",
+        "--input",
+        "--muted",
+        "--muted-foreground",
+        "--popover",
+        "--popover-foreground",
+        "--primary",
+        "--primary-foreground",
+        "--radius",
+        "--radius-2xl",
+        "--radius-3xl",
+        "--radius-4xl",
+        "--radius-lg",
+        "--radius-md",
+        "--radius-sm",
+        "--radius-xl",
+        "--ring",
+        "--secondary",
+        "--secondary-foreground",
+        "--sidebar",
+        "--sidebar-accent",
+        "--sidebar-accent-foreground",
+        "--sidebar-border",
+        "--sidebar-foreground",
+        "--sidebar-primary",
+        "--sidebar-primary-foreground",
+        "--sidebar-ring"
+      ]
+    },
+    "confidence": "observed",
+    "evidence": [
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/font_x_fontHeading__combined-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/font_figtree-vs-baseline.json"
+      },
+      {
+        "type": "diff",
+        "ref": "analysis/v2/diffs/fontHeading_playfair-vs-baseline.json"
+      }
+    ],
+    "note": "Union files: app/globals.css, app/layout.tsx. Combined files: app/globals.css, app/layout.tsx. Union vars: --accent, --accent-foreground, --background, --border, --card, --card-foreground, --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-card, --color-card-foreground, --color-chart-1, --color-chart-2, --color-chart-3, --color-chart-4, --color-chart-5, --color-destructive, --color-foreground, --color-input, --color-muted, --color-muted-foreground, --color-popover, --color-popover-foreground, --color-primary, --color-primary-foreground, --color-ring, --color-secondary, --color-secondary-foreground, --color-sidebar, --color-sidebar-accent, --color-sidebar-accent-foreground, --color-sidebar-border, --color-sidebar-foreground, --color-sidebar-primary, --color-sidebar-primary-foreground, --color-sidebar-ring, --destructive, --font-heading, --font-sans, --foreground, --input, --muted, --muted-foreground, --popover, --popover-foreground, --primary, --primary-foreground, --radius, --radius-2xl, --radius-3xl, --radius-4xl, --radius-lg, --radius-md, --radius-sm, --radius-xl, --ring, --secondary, --secondary-foreground, --sidebar, --sidebar-accent, --sidebar-accent-foreground, --sidebar-border, --sidebar-foreground, --sidebar-primary, --sidebar-primary-foreground, --sidebar-ring. Combined vars: --accent, --accent-foreground, --background, --border, --card, --card-foreground, --chart-1, --chart-2, --chart-3, --chart-4, --chart-5, --color-accent, --color-accent-foreground, --color-background, --color-border, --color-card, --color-card-foreground, --color-chart-1, --color-chart-2, --color-chart-3, --color-chart-4, --color-chart-5, --color-destructive, --color-foreground, --color-input, --color-muted, --color-muted-foreground, --color-popover, --color-popover-foreground, --color-primary, --color-primary-foreground, --color-ring, --color-secondary, --color-secondary-foreground, --color-sidebar, --color-sidebar-accent, --color-sidebar-accent-foreground, --color-sidebar-border, --color-sidebar-foreground, --color-sidebar-primary, --color-sidebar-primary-foreground, --color-sidebar-ring, --destructive, --font-heading, --font-sans, --foreground, --input, --muted, --muted-foreground, --popover, --popover-foreground, --primary, --primary-foreground, --radius, --radius-2xl, --radius-3xl, --radius-4xl, --radius-lg, --radius-md, --radius-sm, --radius-xl, --ring, --secondary, --secondary-foreground, --sidebar, --sidebar-accent, --sidebar-accent-foreground, --sidebar-border, --sidebar-foreground, --sidebar-primary, --sidebar-primary-foreground, --sidebar-ring. Interaction classified as additive."
+  }
+}

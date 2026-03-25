@@ -1,0 +1,40 @@
+{
+  "probedAt": "2026-03-23",
+  "template": "next",
+  "notes": [
+    "These were direct HTTP probes against the live ui.shadcn.com init endpoint.",
+    "They were used to separate exported preset constants from values currently accepted by the live generator."
+  ],
+  "results": [
+    {
+      "name": "baseColor-zinc",
+      "status": 400,
+      "ok": false
+    },
+    {
+      "name": "baseColor-gray",
+      "status": 400,
+      "ok": false
+    },
+    {
+      "name": "baseColor-stone",
+      "status": 400,
+      "ok": false
+    },
+    {
+      "name": "theme-blue",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "chartColor-blue",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "fontHeading-playfair",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

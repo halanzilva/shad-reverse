@@ -1,0 +1,60 @@
+{
+  "pair": "base_x_style",
+  "left": "base_base",
+  "right": "style_vega",
+  "interaction": "additive",
+  "impactedArtifacts": [
+    "components.json",
+    "package.json"
+  ],
+  "impactedTokens": [],
+  "combinedDiff": {
+    "id": "base_x_style__combined-vs-baseline",
+    "changedFiles": [
+      "components.json",
+      "package.json"
+    ],
+    "componentsJsonDiff": {
+      "style": {
+        "before": "radix-nova",
+        "after": "base-vega"
+      }
+    },
+    "packageDiff": {
+      "dependencies": {
+        "@base-ui/react": {
+          "before": null,
+          "after": "^1.3.0"
+        },
+        "radix-ui": {
+          "before": "^1.4.3",
+          "after": null
+        }
+      },
+      "devDependencies": {}
+    },
+    "layoutFontDiff": {},
+    "cssVarChanges": {
+      ":root": {},
+      ".dark": {},
+      "@theme inline": {}
+    },
+    "changedCssVars": []
+  },
+  "confidence": "observed",
+  "evidence": [
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/base_x_style__combined-vs-baseline.json"
+    },
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/base_base-vs-baseline.json"
+    },
+    {
+      "type": "diff",
+      "ref": "analysis/v2/diffs/style_vega-vs-baseline.json"
+    }
+  ],
+  "note": "Union files: components.json, package.json. Combined files: components.json, package.json. Union vars: none. Combined vars: none. Interaction classified as additive."
+}

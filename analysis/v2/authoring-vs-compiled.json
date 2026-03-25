@@ -1,0 +1,63 @@
+{
+  "confidence": "strongly_inferred",
+  "evidence": [
+    {
+      "type": "config-inspection",
+      "ref": "analysis/param-impact-map.json"
+    },
+    {
+      "type": "generated-output",
+      "ref": "analysis/v2/snapshots/baseline.json"
+    },
+    {
+      "type": "package-inspection",
+      "ref": "node_modules/shadcn/dist/index.js"
+    }
+  ],
+  "authoringConfig": {
+    "description": "User- or product-authored inputs that describe intended theme choices.",
+    "fields": [
+      "base",
+      "style",
+      "baseColor",
+      "theme",
+      "chartColor",
+      "iconLibrary",
+      "font",
+      "fontHeading",
+      "radius",
+      "menuAccent",
+      "menuColor",
+      "rtl"
+    ]
+  },
+  "compiledArtifacts": {
+    "description": "Files and token blocks emitted from authoring config.",
+    "artifacts": {
+      "components.json": [
+        "style",
+        "tailwind.baseColor",
+        "iconLibrary",
+        "rtl",
+        "menuColor",
+        "menuAccent"
+      ],
+      "app/globals.css": [
+        ":root semantic tokens",
+        ".dark semantic tokens",
+        "@theme inline aliases",
+        "chart tokens",
+        "sidebar tokens",
+        "radius aliases"
+      ],
+      "app/layout.tsx": [
+        "next/font imports",
+        "font variable wiring"
+      ],
+      "package.json": [
+        "base primitive dependency",
+        "icon package dependency"
+      ]
+    }
+  }
+}

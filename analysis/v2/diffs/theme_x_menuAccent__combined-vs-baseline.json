@@ -1,0 +1,66 @@
+{
+  "id": "theme_x_menuAccent__combined-vs-baseline",
+  "changedFiles": [
+    "app/globals.css",
+    "components.json"
+  ],
+  "componentsJsonDiff": {
+    "menuAccent": {
+      "before": "subtle",
+      "after": "bold"
+    }
+  },
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {
+      "--accent": {
+        "before": "oklch(0.97 0 0)",
+        "after": "oklch(0.488 0.243 264.376)"
+      },
+      "--accent-foreground": {
+        "before": "oklch(0.205 0 0)",
+        "after": "oklch(0.97 0.014 254.604)"
+      },
+      "--primary": {
+        "before": "oklch(0.205 0 0)",
+        "after": "oklch(0.488 0.243 264.376)"
+      },
+      "--primary-foreground": {
+        "before": "oklch(0.985 0 0)",
+        "after": "oklch(0.97 0.014 254.604)"
+      },
+      "--secondary": {
+        "before": "oklch(0.97 0 0)",
+        "after": "oklch(0.967 0.001 286.375)"
+      },
+      "--secondary-foreground": {
+        "before": "oklch(0.205 0 0)",
+        "after": "oklch(0.21 0.006 285.885)"
+      },
+      "--sidebar-primary": {
+        "before": "oklch(0.205 0 0)",
+        "after": "oklch(0.546 0.245 262.881)"
+      },
+      "--sidebar-primary-foreground": {
+        "before": "oklch(0.985 0 0)",
+        "after": "oklch(0.97 0.014 254.604)"
+      }
+    },
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": [
+    "--accent",
+    "--accent-foreground",
+    "--primary",
+    "--primary-foreground",
+    "--secondary",
+    "--secondary-foreground",
+    "--sidebar-primary",
+    "--sidebar-primary-foreground"
+  ]
+}

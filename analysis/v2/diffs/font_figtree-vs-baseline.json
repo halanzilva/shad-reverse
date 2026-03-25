@@ -1,0 +1,31 @@
+{
+  "id": "font_figtree-vs-baseline",
+  "changedFiles": [
+    "app/layout.tsx"
+  ],
+  "componentsJsonDiff": {},
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {
+    "importedFonts": {
+      "before": [
+        "Geist",
+        "Geist_Mono",
+        "Inter"
+      ],
+      "after": [
+        "Geist",
+        "Geist_Mono",
+        "Figtree"
+      ]
+    }
+  },
+  "cssVarChanges": {
+    ":root": {},
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": []
+}

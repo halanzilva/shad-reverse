@@ -1,0 +1,16 @@
+{
+  "id": "baseline-repeat-vs-baseline",
+  "changedFiles": [],
+  "componentsJsonDiff": {},
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {},
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": []
+}

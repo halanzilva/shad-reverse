@@ -1,0 +1,45 @@
+{
+  "id": "chartColor_blue-vs-baseline",
+  "changedFiles": [
+    "app/globals.css"
+  ],
+  "componentsJsonDiff": {},
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {
+      "--chart-1": {
+        "before": "oklch(0.87 0 0)",
+        "after": "oklch(0.809 0.105 251.813)"
+      },
+      "--chart-2": {
+        "before": "oklch(0.556 0 0)",
+        "after": "oklch(0.623 0.214 259.815)"
+      },
+      "--chart-3": {
+        "before": "oklch(0.439 0 0)",
+        "after": "oklch(0.546 0.245 262.881)"
+      },
+      "--chart-4": {
+        "before": "oklch(0.371 0 0)",
+        "after": "oklch(0.488 0.243 264.376)"
+      },
+      "--chart-5": {
+        "before": "oklch(0.269 0 0)",
+        "after": "oklch(0.424 0.199 265.638)"
+      }
+    },
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": [
+    "--chart-1",
+    "--chart-2",
+    "--chart-3",
+    "--chart-4",
+    "--chart-5"
+  ]
+}

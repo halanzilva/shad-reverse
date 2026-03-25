@@ -1,0 +1,36 @@
+{
+  "id": "menuAccent_bold-vs-baseline",
+  "changedFiles": [
+    "app/globals.css",
+    "components.json"
+  ],
+  "componentsJsonDiff": {
+    "menuAccent": {
+      "before": "subtle",
+      "after": "bold"
+    }
+  },
+  "packageDiff": {
+    "dependencies": {},
+    "devDependencies": {}
+  },
+  "layoutFontDiff": {},
+  "cssVarChanges": {
+    ":root": {
+      "--accent": {
+        "before": "oklch(0.97 0 0)",
+        "after": "oklch(0.205 0 0)"
+      },
+      "--accent-foreground": {
+        "before": "oklch(0.205 0 0)",
+        "after": "oklch(0.985 0 0)"
+      }
+    },
+    ".dark": {},
+    "@theme inline": {}
+  },
+  "changedCssVars": [
+    "--accent",
+    "--accent-foreground"
+  ]
+}
